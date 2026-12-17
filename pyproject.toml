@@ -1,0 +1,34 @@
+[build-system]
+requires = ["setuptools>=68.0"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "us-hk-equity-research"
+version = "0.1.0"
+description = "Institutional-grade cross-sectional systematic equity research, convex portfolio optimization, and cost-aware backtesting framework for US and HK universes."
+readme = "README.md"
+requires-python = ">=3.11"
+dependencies = [
+    "numpy>=2.0",
+    "pandas>=2.2",
+    "scipy>=1.13",
+    "scikit-learn>=1.5",
+    "statsmodels>=0.14",
+    "cvxpy>=1.5",
+    "yfinance>=0.2.50",
+    "pyarrow>=17.0",
+    "requests>=2.31",
+    "matplotlib>=3.9",
+    "seaborn>=0.13",
+    "hmmlearn>=0.3",
+]
+
+[project.optional-dependencies]
+dev = ["pytest>=8.0"]
+
+[tool.setuptools.packages.find]
+where = ["src"]
+
+[tool.pytest.ini_options]
+testpaths = ["tests"]
+pythonpath = ["src"]

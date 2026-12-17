@@ -1,0 +1,12 @@
+{
+  "market": "US",
+  "asof_signal_date": "2026-12-11",
+  "currency": "USD",
+  "nav": 10000000.0,
+  "invested_notional": 9999653.15,
+  "cash_residual": 346.85,
+  "invested_pct": 99.9965,
+  "n_positions": 34,
+  "l1_weight_error_bps": 2.05,
+  "l2_weight_error_bps": 0.58
+}

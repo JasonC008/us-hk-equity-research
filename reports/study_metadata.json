@@ -1,0 +1,28 @@
+{
+  "us_primary_combiner": "walk_forward_ridge",
+  "hk_primary_combiner": "ic_weighted",
+  "us_blotter": {
+    "market": "US",
+    "asof_signal_date": "2026-12-11",
+    "currency": "USD",
+    "nav": 10000000.0,
+    "invested_notional": 9999653.15,
+    "cash_residual": 346.85,
+    "invested_pct": 99.9965,
+    "n_positions": 34,
+    "l1_weight_error_bps": 2.05,
+    "l2_weight_error_bps": 0.58
+  },
+  "hk_blotter": {
+    "market": "HK",
+    "asof_signal_date": "2026-12-11",
+    "currency": "HKD",
+    "nav": 50000000.0,
+    "invested_notional": 35201579.54,
+    "cash_residual": 14798420.46,
+    "invested_pct": 70.4032,
+    "n_positions": 20,
+    "l1_weight_error_bps": 23.68,
+    "l2_weight_error_bps": 6.26
+  }
+}
